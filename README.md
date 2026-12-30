@@ -60,10 +60,6 @@ promptla/
 
 ---
 
-## 💾 Veri Saklama
-Projede kullanıcı girişi, hesap, favori, beğeni, yorum veya veritabanı bulunmaz. Tamamen statik HTML5/CSS3/Vanilla JS yapısındadır.
-
-
 ## 🔗 Bağlantılar
 
 <div align="center">
